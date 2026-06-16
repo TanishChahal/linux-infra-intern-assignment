@@ -1,0 +1,6 @@
+[Unit]
+Description=Periodic Automation Maintenance Engine
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /home/infra_admin/linux-infra-intern-assignment/scripts/maintenance.sh

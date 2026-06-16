@@ -1,0 +1,12 @@
+[Unit]
+Description=Infrastructure Demo Web Service
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/infra-demo/infra-demo.env
+ExecStart=/usr/sbin/nginx -g 'daemon off;'
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

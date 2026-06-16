@@ -1,0 +1,9 @@
+[Unit]
+Description=Trigger Periodic Maintenance Every 10 Minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+
+[Install]
+WantedBy=timers.target
